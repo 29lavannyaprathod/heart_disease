@@ -1,0 +1,23 @@
+# Python cache
+_pycache_/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Model files (large + not needed in repo)
+*.pkl
+
+# Dataset files (optional if large/private)
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
